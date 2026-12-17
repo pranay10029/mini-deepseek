@@ -1,0 +1,8 @@
+# Kaggle / Colab images already ship torch; versions verified: torch 2.11 (Kaggle T4 x2), 2.15 (CPU tests)
+torch>=2.4
+numpy
+tokenizers>=0.19
+datasets>=2.18        # IterableDataset.state_dict() for resumable streaming
+huggingface_hub       # checkpoint sync (--hf_repo), Step 4
+wandb                 # logging, Step 4
+pytest

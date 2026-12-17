@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+checkpoints/
+data/*.bin
+data/*.npy
+data/*.json
+data/*.jsonl
+wandb/
+*.pt
+*.zip
+.env
